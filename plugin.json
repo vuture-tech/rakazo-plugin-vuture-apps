@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "vuture-apps",
+  "version": "1.0.0",
+  "description": "vuture.tech apps — workspace tools through Dispatch (Knowledge Vault, Content, and other agent-native apps).",
+  "author": {
+    "name": "vuture.tech",
+    "url": "https://vuture.tech"
+  },
+  "homepage": "https://apps.agents.vuture.tech/dispatch",
+  "repository": "https://github.com/vuture-tech/rakazo-plugin-vuture-apps",
+  "license": "Apache-2.0",
+  "keywords": ["vuture", "dispatch", "mcp", "knowledge-vault", "agents"]
+}

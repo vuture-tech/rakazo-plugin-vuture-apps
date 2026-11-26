@@ -1,20 +1,16 @@
 # vuture.tech apps (Rakazo plugin)
 
-One-click install in Rakazo for the **Dispatch** MCP gateway on `apps.agents.vuture.tech`. Each person still signs in with their own account (OAuth); the plugin only ships the URL and an optional skill—no secrets in git.
+Rakazo plugin for the **Dispatch** MCP gateway at `https://apps.agents.vuture.tech/dispatch/mcp`. No secrets in git.
 
 ## Install
 
-1. In Rakazo: **Integrations → + → From GitHub**.
-2. Paste `https://github.com/vuture-tech/rakazo-plugin-vuture-apps`.
-3. **Preview → Connect**.
-4. Under **Manage MCP servers**, open the Dispatch server and click **Connect OAuth** / **Sign in** (Keycloak + Dispatch consent).
+1. **Integrations → + → From GitHub** → `https://github.com/vuture-tech/rakazo-plugin-vuture-apps`
+2. **Preview → Connect**
+3. **Authentication (required on agents-01 today):** open `https://apps.agents.vuture.tech/dispatch/mcp/connect`, generate a **static token**, paste it under **Manage MCP servers → dispatch → Advanced → Access token**.
+4. Optional: **Add skills** / **Use in this bot** for your agents.
 
-## Marketplace on `rakazo.agents.vuture.tech`
+**Connect OAuth** in Rakazo is not working yet against this Dispatch build (Rakazo v0.16.0 rejects Dispatch OAuth discovery metadata). Use the token path above until vuture-apps ships a metadata fix.
 
-An admin approves this repository at `/admin/plugins` so it appears as **vuture.tech apps** in Integrations for everyone on the instance. Each colleague still completes **Connect OAuth** after install.
+## Operators
 
-## Authentication
-
-Dispatch supports MCP OAuth with dynamic client registration. Leave OAuth client ID and secret empty in Rakazo; use **Connect OAuth** after install.
-
-Fallback: bearer token from `https://apps.agents.vuture.tech/dispatch/mcp/connect` → edit the installed server → **Advanced**.
+Full rollout, marketplace submit, and troubleshooting: [vuture-tech/vuture_tech_ai `bot/rakazo/deploy/marketplace-vuture-apps.md`](https://github.com/vuture-tech/vuture_tech_ai/blob/main/bot/rakazo/deploy/marketplace-vuture-apps.md).
